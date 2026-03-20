@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <theme>
+    <colors>
+      <primary>#181873</primary> <!-- Dark Blue -->
+      <primaryDark>#F97316</primaryDark> <!-- Dark Red -->
+      <primaryLight>#106EBE</primaryLight> <!-- Light Red -->
+      <secondary>#1A1A2E</secondary> <!-- Midnight Blue -->
+      <accent>#F5A623</accent> <!-- Amber Orange -->
+      <background>#F9FAFB</background> <!-- Off White -->
+      <surface>#FFFFFF</surface> <!-- Pure White -->
+      <text>#111827</text> <!-- Midnight Blue -->
+      <textMuted>#6B7280</textMuted> <!-- Medium Gray -->
+      <textLight>#9CA3AF</textLight> <!-- Light Gray -->
+      <border>#E5E7EB</border> <!-- Very Light Gray -->
+      <success>#22C55E</success> <!-- Emerald Green -->
+      <coir>#8B6914</coir> <!-- Coir Brown -->
+      <coirLight>#D4A843</coirLight> <!-- Light Coir Brown -->
+      <coirMuted>#F5E6C8</coirMuted> <!-- Pale Coir Beige -->
+    </colors>
+    <fonts>
+      <heading>Playfair Display</heading>
+      <body>Inter</body>
+      <accent>Lato</accent>
+      <googleFonts>https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;family=Lato:wght@300;400;700&amp;display=swap</googleFonts>
+    </fonts>
+    <borderRadius>
+      <sm>0.375rem</sm>
+      <md>0.5rem</md>
+      <lg>0.75rem</lg>
+      <xl>1rem</xl>
+      <full>9999px</full>
+    </borderRadius>
+    <shadows>
+      <card>0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06)</card>
+      <cardHover>0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04)</cardHover>
+      <nav>0 1px 3px 0 rgba(0,0,0,0.1), 0 1px 2px 0 rgba(0,0,0,0.06)</nav>
+    </shadows>
+  </theme>
+  <site>
+    <name>RR Enterprise</name>
+    <logo>RR</logo>
+    <taglineShort>Nature's Comfort</taglineShort>
+    <navLinks>
+      <link href="/" label="Home"/>
+      <link href="/products" label="Products"/>
+      <link href="/#about" label="About"/>
+      <link href="/#contact" label="Contact"/>
+    </navLinks>
+  </site>
+  <ui>
+    <heroHeight>100vh</heroHeight>
+    <sectionPadding>py-20 px-4</sectionPadding>
+    <containerMaxWidth>max-w-7xl</containerMaxWidth>
+    <cardHoverScale>1.03</cardHoverScale>
+    <animationDuration>300ms</animationDuration>
+    <productsPerPage>12</productsPerPage>
+    <featuredProductsCount>6</featuredProductsCount>
+  </ui>
+</config>

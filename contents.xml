@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<contents>
+  <hero>
+    <headline>RR Enterprise</headline>
+    <subheadline>Premium Coir &amp; Natural Bedding Products</subheadline>
+    <tagline>Experience nature's comfort with our handcrafted coir mattresses and bedding solutions. Built to last, designed for wellness.</tagline>
+    <ctaPrimary>View Products</ctaPrimary>
+    <ctaSecondary>Contact Us</ctaSecondary>
+    <backgroundImage>/images/hero-bg.jpg</backgroundImage>
+  </hero>
+  <about>
+    <sectionLabel>Who We Are</sectionLabel>
+    <heading>Rooted in Nature, Built for Comfort</heading>
+    <description>RR Enterprise offers premium coir-based products, specialising in natural mattresses and eco-friendly bedding. We bring you sustainable quality crafted from the finest coconut husk fibres.</description>
+    <paragraph2>From orthopaedic mattresses to everyday household coir goods, we deliver lasting comfort that respects the environment. True luxury is natural.</paragraph2>
+    <values>
+      <value icon="🌱" title="100% Natural Materials" description="All our coir products are made from sustainably sourced coconut husks, free from harmful chemicals."/>
+      <value icon="🏭" title="Quality Manufacturing" description="Precision crafted under strict quality controls to ensure durability and consistent performance."/>
+      <value icon="♻️" title="Eco-Friendly" description="Committed to sustainable practices — our products are biodegradable and environmentally responsible."/>
+      <value icon="🛌" title="Comfort &amp; Wellness" description="Designed with ergonomic principles to support healthy sleep and overall well-being."/>
+    </values>
+  </about>
+  <stats>
+    <sectionLabel>Our Journey</sectionLabel>
+    <heading>Numbers That Tell Our Story</heading>
+    <items>
+      <stat value="15+" label="Years Experience" description="Over a decade and a half of delivering quality coir products"/>
+      <stat value="500+" label="Happy Clients" description="Trusted by hundreds of families and businesses across the region"/>
+      <stat value="25+" label="Products" description="A wide range of natural coir and bedding products"/>
+      <stat value="100%" label="Natural Materials" description="Every product crafted with premium, eco-friendly coir fibre"/>
+    </items>
+  </stats>
+  <featuredProducts>
+    <sectionLabel>Our Products</sectionLabel>
+    <heading>Featured Products</heading>
+    <subheading>Discover our most popular natural coir mattresses and bedding essentials.</subheading>
+  </featuredProducts>
+  <testimonials>
+    <sectionLabel>What People Say</sectionLabel>
+    <heading>Customer Stories</heading>
+    <items>
+      <testimonial>
+        <name>Priya Rajendran</name>
+        <location>Chennai, Tamil Nadu</location>
+        <rating>5</rating>
+        <text>The Natural Latex Mattress from RR Enterprise has completely transformed my sleep. The coir base provides firm support while the latex top layer is wonderfully comfortable. Best purchase I've made in years!</text>
+        <avatar>PR</avatar>
+      </testimonial>
+      <testimonial>
+        <name>Arjun Nair</name>
+        <location>Coimbatore, Tamil Nadu</location>
+        <rating>5</rating>
+        <text>We bought the Ortho Coir Mattress for my elderly father who suffers from back pain. Within a week he noticed significant improvement. RR Enterprise truly delivers on its promise of quality and wellness.</text>
+        <avatar>AN</avatar>
+      </testimonial>
+      <testimonial>
+        <name>Sunitha Krishnamurthy</name>
+        <location>Madurai, Tamil Nadu</location>
+        <rating>5</rating>
+        <text>Excellent quality products and outstanding customer service. The Organic Mattress Protector is breathable and fits perfectly. Highly recommend RR Enterprise to anyone seeking natural, eco-friendly bedding.</text>
+        <avatar>SK</avatar>
+      </testimonial>
+    </items>
+  </testimonials>
+  <contact>
+    <sectionLabel>Get In Touch</sectionLabel>
+    <heading>Contact Us</heading>
+    <subheading>Have questions or want to place a bulk order? Reach out and our team will respond promptly.</subheading>
+    <info>
+      <address>42, Industrial Estate Road, Coir Nagar, Pollachi, Tamil Nadu – 642 001</address>
+      <phone>+91 98765 43210</phone>
+      <email>info@rrenterprisecoiir.com</email>
+      <whatsapp>+91 98765 43210</whatsapp>
+      <hours>Monday – Saturday: 9:00 AM – 6:00 PM</hours>
+    </info>
+    <form>
+      <namePlaceholder>Your Full Name</namePlaceholder>
+      <emailPlaceholder>your@email.com</emailPlaceholder>
+      <phonePlaceholder>+91 XXXXX XXXXX</phonePlaceholder>
+      <messagePlaceholder>Tell us about your requirements or ask any questions...</messagePlaceholder>
+      <submitLabel>Send Message</submitLabel>
+    </form>
+  </contact>
+  <footer>
+    <tagline>Bringing nature's comfort to your home since 2009.</tagline>
+    <copyright>© 2024 RR Enterprise. All rights reserved.</copyright>
+    <quickLinks>
+      <link href="/" label="Home"/>
+      <link href="/products" label="Products"/>
+      <link href="/#about" label="About Us"/>
+      <link href="/#contact" label="Contact"/>
+    </quickLinks>
+    <categories>
+      <category>Mattresses</category>
+      <category>Mattress Protectors</category>
+      <category>Eco Household Products</category>
+      <category>Apparel Support Materials</category>
+    </categories>
+  </footer>
+</contents>
